@@ -18,4 +18,4 @@ This module implements an automated early-warning safety monitoring system train
 ## Repository Contents
 * `Fire_smoke_detection.ipynb` — Complete notebook with code, outputs, and detailed markdown explanations.
 * `best.pt` — Best-performing trained model weights.
-*  `output_fire_smoke_2.avi` — Predicted output videos showing detected fire and smoke bounding boxes.
+*  `output_fire_smoke.avi` — Predicted output videos showing detected fire and smoke bounding boxes.
